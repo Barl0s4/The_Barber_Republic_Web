@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Barber Republic — Design Concepts</title>
+<style>
+  :root {
+    --bg: #0d0906;
+    --card-bg: #161009;
+    --border: #2a2018;
+    --gold: #c9a24b;
+    --text: #f3ece1;
+    --muted: #9a8f7f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+  }
+  header {
+    text-align: center;
+    padding: 64px 24px 40px;
+  }
+  header .eyebrow {
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  header h1 {
+    font-size: clamp(28px, 5vw, 44px);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+  header p {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px 80px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+  }
+  .thumb-wrap {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #000;
+    border-bottom: 1px solid var(--border);
+  }
+  .thumb-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+  .card:hover .thumb-wrap img {
+    transform: scale(1.03);
+  }
+  .card-body {
+    padding: 20px 22px 24px;
+  }
+  .card-body h2 {
+    font-size: 18px;
+    margin: 0 0 6px;
+  }
+  .card-body p {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin: 0 0 14px;
+    line-height: 1.4;
+  }
+  .view-link {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .view-link::after {
+    content: "\2192";
+    transition: transform 0.2s ease;
+  }
+  .card:hover .view-link::after {
+    transform: translateX(4px);
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--muted);
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">The Barber Republic</div>
+  <h1>Design Concepts</h1>
+  <p>Five standalone landing page directions. Click any card to open the full page.</p>
+</header>
+
+<div class="grid">
+
+  <a class="card" href="Barber%20Republic%20-%20Standalone.html">
+    <div class="thumb-wrap">
+      <img src="thumbnails/thumb-standalone.png" alt="Standalone design preview" loading="lazy">
+    </div>
+    <div class="card-body">
+      <h2>Standalone</h2>
+      <p>The original baseline design.</p>
+      <span class="view-link">View page</span>
+    </div>
+  </a>
+
+  <a class="card" href="Barber%20Republic%20-%20Brass%20and%20Leather%20(Standalone).html">
+    <div class="thumb-wrap">
+      <img src="thumbnails/thumb-brass-leather.png" alt="Brass and Leather design preview" loading="lazy">
+    </div>
+    <div class="card-body">
+      <h2>Brass and Leather</h2>
+      <p>Warm, split-screen layout with brass and leather tones.</p>
+      <span class="view-link">View page</span>
+    </div>
+  </a>
+
+  <a class="card" href="Barber%20Republic%20-%20Editorial%20Red%20(Standalone).html">
+    <div class="thumb-wrap">
+      <img src="thumbnails/thumb-editorial-red.png" alt="Editorial Red design preview" loading="lazy">
+    </div>
+    <div class="card-body">
+      <h2>Editorial Red</h2>
+      <p>Bold editorial style with a striking red accent.</p>
+      <span class="view-link">View page</span>
+    </div>
+  </a>
+
+  <a class="card" href="Barber%20Republic%20-%20Gold%20Standard%20(Standalone).html">
+    <div class="thumb-wrap">
+      <img src="thumbnails/thumb-gold-standard.png" alt="Gold Standard design preview" loading="lazy">
+    </div>
+    <div class="card-body">
+      <h2>Gold Standard</h2>
+      <p>Premium, gold-forward take on the brand.</p>
+      <span class="view-link">View page</span>
+    </div>
+  </a>
+
+  <a class="card" href="Barber%20Republic%20-%20The%20Parlor%20(Standalone).html">
+    <div class="thumb-wrap">
+      <img src="thumbnails/thumb-the-parlor.png" alt="The Parlor design preview" loading="lazy">
+    </div>
+    <div class="card-body">
+      <h2>The Parlor</h2>
+      <p>Classic parlor-inspired atmosphere and typography.</p>
+      <span class="view-link">View page</span>
+    </div>
+  </a>
+
+</div>
+
+<footer>
+  The Barber Republic — internal design review
+</footer>
+
+</body>
+</html>
